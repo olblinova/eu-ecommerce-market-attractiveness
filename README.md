@@ -2,8 +2,11 @@
 
 Аналітичний проєкт на відкритих даних Eurostat (2020–2025, 27 країн ЄС).
 
-**Автор:** Блінова Ольга · [LinkedIn]([https://www.linkedin.com/in/olha-blinova-a93014354/])
-**Ноутбук:** [Google Colab]([https://colab.research.google.com/drive/1GnvBGvAAr0CrpgP3bAg60PsyZypZUIZm?usp=sharing]) · **Дашборд:** [Tableau Public]([https://public.tableau.com/app/profile/olha.blinova/viz/EUE-commerceMarketAttractiveness/e-commerce?publish=yes])
+**Автор:** Блінова Ольга · [LinkedIn](https://www.linkedin.com/in/olha-blinova-a93014354/)
+
+**Ноутбук:** [Google Colab](https://colab.research.google.com/drive/1GnvBGvAAr0CrpgP3bAg60PsyZypZUIZm?usp=sharing)
+
+**Дашборд:** [Tableau Public](https://public.tableau.com/app/profile/olha.blinova/viz/EUE-commerceMarketAttractiveness/e-commerce)
 
 ## Про що проєкт
 Європейська компанія планує вихід в онлайн-торгівлю на нові ринки ЄС, але ресурсів вистачає лише на кілька країн. Проєкт допомагає скласти короткий список ринків на основі даних, а не «за відчуттям».
